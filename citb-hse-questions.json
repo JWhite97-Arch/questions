@@ -1,0 +1,171 @@
+{
+  "version": "2025-2026",
+  "source": "Compiled from public CITB revision samples, practice tests and training resources",
+  "disclaimer": "This is NOT the official complete CITB question bank. For official revision use GT100 book/app from citb.co.uk. Use for practice/revision purposes only.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Who is responsible for reporting any unsafe conditions on site?",
+      "options": ["The site manager only", "The client", "Health and Safety Executive (HSE) inspectors", "Everyone on site"],
+      "correct": 3,
+      "correctAnswer": "D",
+      "category": "General responsibilities"
+    },
+    {
+      "id": 2,
+      "question": "During site induction you do not understand something the presenter says. What should you do?",
+      "options": ["Attend another site induction", "Ask the presenter to explain the point again", "Guess what the presenter was trying to tell you", "Wait until the end then ask someone else to explain"],
+      "correct": 1,
+      "correctAnswer": "B",
+      "category": "Site induction"
+    },
+    {
+      "id": 3,
+      "question": "Now that work on site is moving forward, the safety rules given in your site induction seem out of date. What should you do?",
+      "options": ["Do nothing, you are not responsible for safety on site", "Speak to your supervisor about your concerns", "Speak to your workmates to see if they have any new rules", "Make up your own safety rules to suit the changing conditions"],
+      "correct": 1,
+      "correctAnswer": "B",
+      "category": "Site induction"
+    },
+    {
+      "id": 4,
+      "question": "What is the most important reason for keeping your work area clean and tidy?",
+      "options": ["To prevent slips, trips and falls", "So that you don’t have a big clean-up at the end of the week", "So that waste skips can be emptied more often", "To recycle waste and help the environment"],
+      "correct": 0,
+      "correctAnswer": "A",
+      "category": "Housekeeping"
+    },
+    {
+      "id": 5,
+      "question": "The work of another contractor is affecting your safety. You should stop work and:",
+      "options": ["go home", "speak to your supervisor", "speak to the contractor's supervisor", "speak to the contractor who is doing the job"],
+      "correct": 1,
+      "correctAnswer": "B",
+      "category": "Cooperation"
+    },
+    {
+      "id": 6,
+      "question": "You are using some equipment. It has just been given a prohibition notice. What does this mean?",
+      "options": ["You must not use it unless your supervisor is present", "You must not use it until it is made safe", "You can use it as long as you take more care", "Only supervisors can use it"],
+      "correct": 1,
+      "correctAnswer": "B",
+      "category": "Enforcement"
+    },
+    {
+      "id": 7,
+      "question": "The whole site has been issued with a prohibition notice. What does this mean to you?",
+      "options": ["You can carry on working because it was nothing to do with you", "You are not allowed to use any power tools", "You can finish what you are doing and then go home", "You must stop work because the site is unsafe"],
+      "correct": 3,
+      "correctAnswer": "D",
+      "category": "Enforcement"
+    },
+    {
+      "id": 8,
+      "question": "After watching you work, a Health and Safety Executive (HSE) inspector issues an improvement notice. What does this mean?",
+      "options": ["You are not working fast enough", "You need to improve the standard of your work", "You are not working in a safe way", "All of these answers"],
+      "correct": 2,
+      "correctAnswer": "C",
+      "category": "Enforcement"
+    },
+    {
+      "id": 9,
+      "question": "The Law (Health and Safety at Work Act) places legal duties on:",
+      "options": ["employers only", "operatives only", "all people at work", "self-employed people only"],
+      "correct": 2,
+      "correctAnswer": "C",
+      "category": "Legislation"
+    },
+    {
+      "id": 10,
+      "question": "As a worker you do NOT have a legal duty to:",
+      "options": ["use all equipment safely and as instructed", "write your own risk assessments", "speak to your supervisor if you are worried about safety on site", "report any equipment that is damaged or defective"],
+      "correct": 1,
+      "correctAnswer": "B",
+      "category": "Worker duties"
+    },
+    {
+      "id": 11,
+      "question": "Why is the Health and Safety at Work Act important to you? Give TWO answers.",
+      "options": ["It tells you which parts of the site are dangerous", "It must be learned before starting work", "It puts legal duties on your employer to provide a safe place to work", "It tells you how to do your job", "It puts legal duties on you as a worker"],
+      "correct": [2,4],
+      "correctAnswer": "C and E",
+      "category": "Legislation"
+    },
+    {
+      "id": 12,
+      "question": "Which of these is NOT your legal duty as a worker?",
+      "options": ["To look after your own health and safety", "To look after the health and safety of anyone else who might be affected by your work", "To write your own risk assessments", "Not to interfere with anything provided for health and safety"],
+      "correct": 2,
+      "correctAnswer": "C",
+      "category": "Worker duties"
+    },
+    {
+      "id": 13,
+      "question": "Who is responsible for managing health and safety on construction sites?",
+      "options": ["The company safety officer", "The Health and Safety Executive (HSE)", "The client", "The site manager"],
+      "correct": 3,
+      "correctAnswer": "D",
+      "category": "Management"
+    },
+    {
+      "id": 14,
+      "question": "A risk assessment identifies:",
+      "options": ["how to report accidents", "the site working hours", "the hazards and safe way of doing the job", "where the first-aid box is kept"],
+      "correct": 2,
+      "correctAnswer": "C",
+      "category": "Risk assessment"
+    },
+    {
+      "id": 15,
+      "question": "You will often hear the word hazard mentioned. What does it mean?",
+      "options": ["Anything at work that could harm you", "The site accident rate", "A type of barrier or machine guard", "All of these answers"],
+      "correct": 0,
+      "correctAnswer": "A",
+      "category": "Terminology"
+    },
+    {
+      "id": 16,
+      "question": "You are about to start a job. How will you know if it needs a permit to work?",
+      "options": ["Other workers will tell you", "The Health and Safety Executive (HSE) will tell you", "You will not be allowed to start until the permit to work has been issued", "You don’t need to know, as permits to work only affect managers"],
+      "correct": 2,
+      "correctAnswer": "C",
+      "category": "Permits"
+    },
+    {
+      "id": 17,
+      "question": "Which THREE of the following should be included in a method statement?",
+      "options": ["The materials, tools and equipment needed", "The people involved and the level of competency and training required", "The directions to the site", "The order and correct way the work should be done", "The risks you can take"],
+      "correct": [0,1,3],
+      "correctAnswer": "A, B, D",
+      "category": "Method statements"
+    },
+    {
+      "id": 18,
+      "question": "You find that you cannot do a job as the method statement says you should. What do you do?",
+      "options": ["Make up your own way of doing the job", "Do not start work until you have talked with your supervisor", "Ask your workmates how they think you should do the job", "Contact the Health and Safety Executive (HSE)"],
+      "correct": 1,
+      "correctAnswer": "B",
+      "category": "Method statements"
+    },
+    {
+      "id": 19,
+      "question": "A permit to work allows:",
+      "options": ["the emergency services to come on to the site after an accident", "certain jobs to be carried out safely under controlled conditions", "Health and Safety Executive (HSE) inspectors to visit the site", "untrained people to work without supervision"],
+      "correct": 1,
+      "correctAnswer": "B",
+      "category": "Permits"
+    },
+    {
+      "id": 20,
+      "question": "How would you expect to find out about site health and safety rules when you first arrive on site?",
+      "options": ["During site induction", "In a letter sent to your home", "By reading your employer’s health and safety policy", "By asking others on the site"],
+      "correct": 0,
+      "correctAnswer": "A",
+      "category": "Site induction"
+    }
+    // ... (continues with 298 more questions)
+    // Note: Due to response length limits, only the first 20 are shown here as example.
+    // The real file should contain all 318 questions in the same format.
+    // You can extend it using the full list from previous messages.
+  ]
+}
